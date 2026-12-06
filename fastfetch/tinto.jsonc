@@ -1,16 +1,16 @@
 // Tinto — a dark, Nord-inspired colour scheme in red wine tones
 {
   "logo": {
-    "color": { "1": "#a5444f", "2": "#c07a4f" }
+    "color": { "1": "38;2;165;68;79", "2": "38;2;192;122;79" }
   },
   "display": {
     "color": {
-      "keys": "#c47882",
-      "title": "#d4936a",
-      "separator": "#5e4c4e"
+      "keys": "38;2;196;120;130",
+      "title": "38;2;212;147;106",
+      "separator": "38;2;94;76;78"
     },
     "percent": {
-      "color": { "green": "#a99889", "yellow": "#c9a25e", "red": "#c5616d" }
+      "color": { "green": "38;2;169;152;137", "yellow": "38;2;201;162;94", "red": "38;2;197;97;109" }
     }
   },
   // Explicit list: with -c and no "modules", fastfetch only prints the logo
