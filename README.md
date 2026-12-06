@@ -5,8 +5,8 @@
 ![Tinto in a terminal](assets/preview.svg)
 
 A dark terminal colour scheme inspired by Nord's calm, low-glare style, poured in
-red wine tones: a near-black background with a wine tint, wine reds and burgundy,
-and sober accents in copper, brass, terracotta and steel grey. Every foreground
+red wine tones: a near-black background with a wine tint, wine red,
+and sober accents in cork, copper, brass, plum and steel grey. Every foreground
 colour is tuned to stay readable during long sessions.
 
 It ships themes for **foot**, **kitty**, **alacritty**, **btop** and **fastfetch**, a
@@ -23,16 +23,18 @@ log in over SSH.
 | Background / foreground | `#1f1417` | `#ddd2cc` |
 | 0 black | `#2c2022` | `#5e4c4e` |
 | 1 red — wine | `#c5616d` | `#c47882` |
-| 2 green — terracotta | `#a47468` | `#b8826f` |
+| 2 green — cork | `#a99889` | `#b8ada3` |
 | 3 yellow — brass | `#c9a25e` | `#ddb978` |
 | 4 blue — steel | `#7d8a96` | `#97a4b0` |
-| 5 magenta — burgundy | `#b26b7c` | `#b57f8c` |
+| 5 magenta — plum | `#af83a2` | `#bc9eb4` |
 | 6 cyan — copper | `#c07a4f` | `#d4936a` |
 | 7 white | `#c9bfba` | `#ece4df` |
 | Selection / cursor | `#722f37` | `#c47882` |
 
-Sober tones: wine reds and burgundy alongside copper, brass, terracotta and steel grey.
-The "green" slot is terracotta on purpose, so nothing breaks the palette.
+Sober tones: wine red alongside cork, copper, brass, plum and steel grey.
+The "green" slot is cork on purpose, so nothing breaks the palette, and every accent
+differs from the wine red in lightness, hue or saturation so `git diff`, `ripgrep` and
+friends stay easy to read.
 The classic wine red `#722f37` is used where it does not need to be read as text:
 selection background and the selected row in btop. Every foreground colour (except the
 intentionally dim grey used for hints) reaches at least 4.5:1 against the background.

@@ -10,7 +10,7 @@
       "separator": "#5e4c4e"
     },
     "percent": {
-      "color": { "green": "#a47468", "yellow": "#c9a25e", "red": "#c5616d" }
+      "color": { "green": "#a99889", "yellow": "#c9a25e", "red": "#c5616d" }
     }
   },
   // Explicit list: with -c and no "modules", fastfetch only prints the logo
