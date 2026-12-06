@@ -1,0 +1,32 @@
+# Tinto — a dark, Nord-inspired colour scheme in red wine tones
+[colors.primary]
+foreground = "#ddd2cc"
+background = "#1f1417"
+
+[colors.cursor]
+text = "#1f1417"
+cursor = "#c47882"
+
+[colors.selection]
+text = "#ece4df"
+background = "#722f37"
+
+[colors.normal]
+black   = "#2c2022"
+red     = "#c5616d"
+green   = "#a47468"
+yellow  = "#c9a25e"
+blue    = "#7d8a96"
+magenta = "#b26b7c"
+cyan    = "#c07a4f"
+white   = "#c9bfba"
+
+[colors.bright]
+black   = "#5e4c4e"
+red     = "#c47882"
+green   = "#b8826f"
+yellow  = "#ddb978"
+blue    = "#97a4b0"
+magenta = "#b57f8c"
+cyan    = "#d4936a"
+white   = "#ece4df"

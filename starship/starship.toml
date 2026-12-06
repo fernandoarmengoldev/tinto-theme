@@ -1,0 +1,83 @@
+# Prompt con los colores ANSI de la terminal (se adapta al tema que tengas)
+"$schema" = 'https://starship.rs/config-schema.json'
+format = """
+[](green)$os$username[](bg:cyan fg:green)$directory[](fg:cyan bg:blue)$git_branch$git_status[](fg:blue bg:yellow)$python$nodejs$golang$rust$java$c[](fg:yellow bg:bright-black)$cmd_duration$time[ ](fg:bright-black)
+$character"""
+add_newline = true
+
+[os]
+disabled = false
+style = "bg:green fg:black"
+format = "[ $symbol]($style)"
+[os.symbols]
+Arch = " "
+Debian = " "
+Windows = " "
+Linux = " "
+
+[username]
+show_always = true
+style_user = "bg:green fg:black"
+style_root = "bg:red fg:black"
+format = "[$user ]($style)"
+
+[directory]
+style = "bg:cyan fg:black bold"
+format = "[ $path ]($style)"
+truncation_length = 3
+truncation_symbol = "…/"
+[directory.substitutions]
+"Documents" = "\U000f0219 "
+"Downloads" = " "
+"Music" = "\U000f075a "
+"Pictures" = " "
+
+[git_branch]
+symbol = ""
+style = "bg:blue fg:black"
+format = "[ $symbol $branch ]($style)"
+
+[git_status]
+style = "bg:blue fg:black"
+format = "[($all_status$ahead_behind )]($style)"
+
+[nodejs]
+symbol = ""
+style = "bg:yellow fg:black"
+format = "[ $symbol ($version) ]($style)"
+[python]
+symbol = ""
+style = "bg:yellow fg:black"
+format = "[ $symbol ($version) ]($style)"
+[rust]
+symbol = ""
+style = "bg:yellow fg:black"
+format = "[ $symbol ($version) ]($style)"
+[golang]
+symbol = ""
+style = "bg:yellow fg:black"
+format = "[ $symbol ($version) ]($style)"
+[java]
+symbol = ""
+style = "bg:yellow fg:black"
+format = "[ $symbol ($version) ]($style)"
+[c]
+symbol = ""
+style = "bg:yellow fg:black"
+format = "[ $symbol ($version) ]($style)"
+
+[cmd_duration]
+min_time = 2000
+style = "bg:bright-black fg:yellow"
+format = "[  $duration ]($style)"
+
+[time]
+disabled = false
+time_format = "%R"
+style = "bg:bright-black fg:white"
+format = "[  $time ]($style)"
+
+[character]
+success_symbol = "[❯](bold fg:green)"
+error_symbol = "[❯](bold fg:red)"
+vimcmd_symbol = "[❮](bold fg:blue)"

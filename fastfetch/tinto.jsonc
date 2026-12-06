@@ -1,0 +1,23 @@
+// Tinto — a dark, Nord-inspired colour scheme in red wine tones
+{
+  "logo": {
+    "color": { "1": "#a5444f", "2": "#c07a4f" }
+  },
+  "display": {
+    "color": {
+      "keys": "#c47882",
+      "title": "#d4936a",
+      "separator": "#5e4c4e"
+    },
+    "percent": {
+      "color": { "green": "#a47468", "yellow": "#c9a25e", "red": "#c5616d" }
+    }
+  },
+  // Explicit list: with -c and no "modules", fastfetch only prints the logo
+  "modules": [
+    "title", "separator", "os", "host", "kernel", "uptime", "packages", "shell",
+    "display", "de", "wm", "wmtheme", "theme", "icons", "font", "cursor",
+    "terminal", "terminalfont", "cpu", "gpu", "memory", "swap", "disk",
+    "localip", "battery", "poweradapter", "locale", "break", "colors"
+  ]
+}
