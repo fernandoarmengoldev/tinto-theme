@@ -2,6 +2,8 @@
 
 > *Tinto* — Spanish for red wine (*vino tinto*).
 
+![Tinto in a terminal](assets/preview.svg)
+
 A dark terminal colour scheme inspired by Nord's calm, low-glare style, poured in
 red wine tones: a near-black background with a wine tint, wine reds and burgundy,
 and sober accents in copper, brass, terracotta and steel grey. Every foreground
@@ -13,6 +15,8 @@ theme), and **zsh** snippets for syntax highlighting and for keeping Tinto when 
 log in over SSH.
 
 ## Palette
+
+![Tinto palette](assets/palette.svg)
 
 | Role | Normal | Bright |
 |---|---|---|
