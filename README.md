@@ -86,6 +86,11 @@ after the plugin is sourced, so valid commands show in brass and unknown ones in
 Your local terminal must accept OSC 4/10/11 escape sequences (foot, kitty, alacritty,
 WezTerm, GNOME Terminal and Konsole do). It is not applied inside tmux.
 
+## See also
+
+- [Musgo](https://github.com/fernandoarmengoldev/musgo-theme) — moss and forest tones
+- [Miel](https://github.com/fernandoarmengoldev/miel-theme) — honey and amber tones
+
 ## License
 
 [MIT](LICENSE)
